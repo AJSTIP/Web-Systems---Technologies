@@ -1,0 +1,73 @@
+/* Center everything on the page */
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex; /* Use flexbox for centering */
+    flex-direction: column; /* Stack children vertically */
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Full viewport height */
+    background: #fbff00;
+    background: linear-gradient(135deg, #72abda 0%, #e996e5 100%);
+    margin: 0;
+}
+
+/* Style for the counter display */
+#counter-container {
+    margin-bottom: 30px;
+}
+
+#counter {
+    font-size: 8rem; /* Large font for visibility */
+    font-weight: bold;
+    color: #333;
+    padding: 20px 60px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+/* Container for the buttons */
+#buttons-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    gap: 20px; /* Space between buttons */
+}
+
+/* General button styles */
+button {
+    font-size: 1.2rem;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 8px;
+    background: #0078d7;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+/* Hover effect for buttons */
+button:hover {
+    background: #005fa3;
+    transform: translateY(-2px) scale(1.05);
+}
+
+/* Active (pressed) effect */
+button:active {
+    background: #003e6b;
+    transform: scale(0.98);
+}
+
+/* Reset button with a different color */
+#reset {
+    background: #e81123;
+}
+
+#reset:hover {
+    background: #b50d1e;
+}
+
+#reset:active {
+    background: #7a0814;
+}
